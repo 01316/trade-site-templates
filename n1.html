@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Werkstatt | 工厂类 / 编辑式长页</title>
+<meta name="description" content="Werkstatt 外贸展示模板，工厂类 / 杂志编辑式排版，中英双语。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="./assets/base.css">
+<style>
+.n1{background:#f4f1ea;color:#16150f;font-family:Georgia,"Times New Roman","Noto Serif SC",serif}
+.n1 .t-nav{background:rgba(244,241,234,.92);border-bottom:1px solid #d9d3c6;padding:0 32px;height:64px}
+.n1 .logo{font-family:Georgia,serif;letter-spacing:.22em;font-size:13px;font-weight:600}
+.n1 .logo i{display:none}
+.n1 .links a{color:#4a463c;letter-spacing:.06em;font-size:12px;text-transform:uppercase}
+.n1 .links a:hover{color:#b4532a}
+.n1 .t-btn{background:#16150f;color:#f4f1ea;border-radius:0;letter-spacing:.08em;font-size:12px;text-transform:uppercase;height:38px;padding:0 20px}
+.n1-masthead{padding:28px 32px 0;display:flex;justify-content:space-between;align-items:flex-end;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.14em;color:#8a8375;text-transform:uppercase;border-bottom:1px solid #16150f}
+.n1-hero{padding:56px 32px 40px;border-bottom:1px solid #d9d3c6}
+.n1-hero h1{font-size:clamp(34px,5.4vw,66px);line-height:1.02;letter-spacing:-.025em;font-weight:400;max-width:15ch}
+.n1-hero h1 em{font-style:italic;color:#b4532a}
+.n1-hero .lede{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:34px;align-items:end}
+.n1-hero p{font-family:Inter,sans-serif;font-size:14.5px;line-height:1.75;color:#4a463c;max-width:46ch}
+.n1-hero p::first-letter{float:left;font-family:Georgia,serif;font-size:46px;line-height:.82;padding:4px 10px 0 0;color:#b4532a}
+.n1-meta{font-family:Inter,sans-serif;font-size:11.5px;line-height:1.9;color:#8a8375;letter-spacing:.04em;text-align:right}
+.n1-meta b{display:block;color:#16150f;letter-spacing:.1em;font-size:10.5px;text-transform:uppercase;margin-bottom:6px}
+.n1-photo{margin:0;border-bottom:1px solid #d9d3c6}
+.n1-photo img{width:100%;height:clamp(280px,46vw,520px);object-fit:cover;display:block;filter:saturate(.86) contrast(1.03)}
+.n1-photo figcaption{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:14px 32px;font-family:Inter,sans-serif;font-size:11.5px;color:#6f6a5e;line-height:1.6}
+.n1-photo .no{font-family:Georgia,serif;font-size:11.5px;letter-spacing:.1em;color:#b4532a}
+.n1-chapter{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;padding:56px 32px;border-bottom:1px solid #d9d3c6;align-items:start}
+.n1-chapter.rev{grid-template-columns:1.15fr .85fr}
+.n1-chapter.rev .n1-ch-txt{order:2}
+.n1-num{font-family:Georgia,serif;font-size:12px;letter-spacing:.2em;color:#b4532a;border-top:2px solid #b4532a;padding-top:10px;display:inline-block;margin-bottom:18px}
+.n1-ch-txt h2{font-size:clamp(24px,2.6vw,34px);line-height:1.16;font-weight:400;margin-bottom:16px}
+.n1-ch-txt p{font-family:Inter,sans-serif;font-size:14px;line-height:1.8;color:#4a463c;margin-bottom:12px}
+.n1-list{font-family:Inter,sans-serif;font-size:13px;line-height:2;color:#4a463c;margin-top:16px;border-top:1px solid #d9d3c6;padding-top:12px}
+.n1-list span{display:flex;justify-content:space-between;gap:16px}
+.n1-list span b{font-weight:500;color:#16150f}
+.n1-ch-fig{margin:0;overflow:hidden;background:#ddd6c8}
+.n1-ch-fig img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block;filter:saturate(.86);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.n1-ch-fig:hover img{transform:scale(1.03)}
+.n1-ch-fig figcaption{font-family:Inter,sans-serif;font-size:11px;color:#8a8375;padding:10px 0 0;line-height:1.6}
+.n1-quote{padding:64px 32px;background:#16150f;color:#f4f1ea}
+.n1-quote blockquote{font-size:clamp(22px,3vw,38px);line-height:1.28;font-style:italic;max-width:22ch;margin:0}
+.n1-quote cite{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#a89f8c;margin-top:22px}
+.n1-tbl{padding:56px 32px;border-bottom:1px solid #d9d3c6}
+.n1-tbl h3{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-family:Inter,sans-serif;color:#8a8375;margin-bottom:20px}
+.n1-tbl table{width:100%;border-collapse:collapse;font-family:Inter,sans-serif;font-size:13px}
+.n1-tbl th,.n1-tbl td{text-align:left;padding:13px 10px;border-bottom:1px solid #ddd6c8}
+.n1-tbl th{font-weight:500;color:#6f6a5e;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.n1-tbl td:first-child{font-weight:500;color:#16150f}
+.n1-cta{padding:64px 32px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.n1-cta h2{font-size:clamp(26px,3.4vw,44px);line-height:1.1;font-weight:400;max-width:18ch}
+.n1-cta p{font-family:Inter,sans-serif;font-size:14px;color:#4a463c;margin-top:14px;max-width:44ch;line-height:1.7}
+.n1-cta a{display:inline-flex;align-items:center;gap:10px;background:#b4532a;color:#fff;text-decoration:none;font-family:Inter,sans-serif;font-size:13px;letter-spacing:.06em;height:52px;padding:0 28px}
+.n1 .t-foot{background:#16150f;color:#a89f8c;font-family:Inter,sans-serif;font-size:11.5px;padding:26px 32px;display:flex;justify-content:space-between}
+@media(max-width:820px){
+.n1-hero .lede,.n1-chapter,.n1-chapter.rev,.n1-cta{grid-template-columns:1fr;gap:24px}
+.n1-meta{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="wk-fab">
+  <a href="./index.html">&larr; 模板库</a>
+  <button data-lang="en" class="on">EN</button>
+  <button data-lang="zh">中</button>
+</div>
+
+<div class="pane n1" data-pane="n1">
+  <nav class="t-nav">
+    <div class="logo"><i></i>WERKSTATT</div>
+    <div class="links">
+      <a href="#c1" data-i18n="nav.caps">Workshop</a>
+      <a href="#c2" data-i18n="nav.process">Process</a>
+      <a href="#c3" data-i18n="nav.certs">Tolerances</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="t-btn" href="#cta" data-i18n="cta.talk">Talk to us</a>
+  </nav>
+
+  <div class="n1-masthead">
+    <span data-i18n="n1.issue">Issue 04 / Tooling and small runs</span>
+    <span>Bao'an · Shenzhen</span>
+  </div>
+
+  <header class="n1-hero">
+    <h1 data-i18n="n1.h1">Small runs, made by people who still <em>read drawings</em>.</h1>
+    <div class="lede">
+      <p data-i18n="n1.p">We are a 40-person shop behind a bigger factory gate. Prototypes, bridge batches and the awkward 200-piece order your main supplier keeps pushing back. If the drawing has a note in the corner, somebody here will actually read it.</p>
+      <div class="n1-meta">
+        <b data-i18n="n1.meta1">Current capacity</b>
+        <span data-i18n="n1.meta2">6 CNC · 2 lathes · 2 EDM</span><br>
+        <span data-i18n="n1.meta3">Tightest tolerance 0.01 mm</span><br>
+        <span data-i18n="n1.meta4">Fastest sample: 5 working days</span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="n1-photo">
+    <img src="./assets/img/molding.jpg" alt="Injection moulding cell, second shot">
+    <figcaption><span class="no">FIG. 01</span><span><span class="cap-en">Second shot on a 250 t press. The mould is from 2019 and has run about 400,000 cycles; the shop re-polishes it twice a year whether the customer asks or not.</span><span class="cap-zh">250 吨机台的第二模。这套模具 2019 年开的，跑了四十万模左右；不管客户提不提，我们一年重抛两次。</span></span></figcaption>
+  </figure>
+
+  <section class="n1-chapter" id="c1">
+    <div class="n1-ch-txt">
+      <span class="n1-num">01</span>
+      <h2 data-i18n="n1.h2">What actually leaves the door</h2>
+      <p data-i18n="n1.p2">Most of it is not pretty. Fixtures, brackets, a heat sink that had to lose 3 grams, housings for adapters that will be sold under a brand name we never see.</p>
+      <p data-i18n="n1.p3">We quote from the drawing, not from a category page. So the price you get on Monday is the price on the PO, unless the drawing changes.</p>
+      <div class="n1-list">
+        <span><b data-i18n="n1.l1">Aluminium parts</b><span>6061 / 7075</span></span>
+        <span><b data-i18n="n1.l2">Small runs</b><span>200 – 5,000</span></span>
+        <span><b data-i18n="n1.l3">Finishes</b><span data-i18n="n1.l3v">Anodise, bead blast, laser</span></span>
+      </div>
+    </div>
+    <figure class="n1-ch-fig">
+      <img src="./assets/img/smt-line.jpg" alt="SMT line at night">
+      <figcaption><span class="cap-en">Line 3 at 22:40. One operator, two machines, and a light that is on because the AOI camera needs it.</span><span class="cap-zh">22:40 的 3 号线。一个操作员，两台机器，那盏灯亮着是因为 AOI 相机要它亮。</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="n1-chapter rev" id="c2">
+    <div class="n1-ch-txt">
+      <span class="n1-num">02</span>
+      <h2 data-i18n="n1.h3">The boring part is the schedule</h2>
+      <p data-i18n="n1.p4">A sample in five days is easy to promise and hard to keep. We keep it by holding two machines free every week, which costs us money and is the reason people come back.</p>
+      <p data-i18n="n1.p5">If a job slips, you hear it the afternoon it slips, not on the ship date. That call is usually mine.</p>
+      <div class="n1-list">
+        <span><b data-i18n="n1.l4">Sample</b><span data-i18n="n1.l4v">5 – 7 working days</span></span>
+        <span><b data-i18n="n1.l5">Tooling</b><span data-i18n="n1.l5v">3 – 4 weeks to T1</span></span>
+        <span><b data-i18n="n1.l6">Batch</b><span data-i18n="n1.l6v">10 – 15 days</span></span>
+      </div>
+    </div>
+    <figure class="n1-ch-fig">
+      <img src="./assets/img/qc-caliper.jpg" alt="Caliper check on a terminal">
+      <figcaption><span class="cap-en">0.02 mm is the width of a hair. It is also the difference between a plug that clicks and one that falls out in a pocket.</span><span class="cap-zh">0.02 毫米是一根头发，也是插头“咔”一声和从口袋里掉出来之间的差别。</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="n1-quote">
+    <blockquote data-i18n="n1.q">“We would rather lose a job than ship a batch we would not put our own name on.”</blockquote>
+    <cite data-i18n="n1.qc">Workshop lead, 14 years on the floor</cite>
+  </section>
+
+  <section class="n1-tbl" id="c3">
+    <h3 data-i18n="n1.h4">Tolerances we will sign for</h3>
+    <table>
+      <tr><th data-i18n="n1.t1">Feature</th><th data-i18n="n1.t2">Standard</th><th data-i18n="n1.t3">Tight</th></tr>
+      <tr><td data-i18n="n1.r1">Milled pocket</td><td>±0.05 mm</td><td>±0.01 mm</td></tr>
+      <tr><td data-i18n="n1.r2">Turned OD</td><td>±0.03 mm</td><td>±0.008 mm</td></tr>
+      <tr><td data-i18n="n1.r3">Hole position</td><td>±0.05 mm</td><td>±0.015 mm</td></tr>
+      <tr><td data-i18n="n1.r4">Surface</td><td>Ra 1.6</td><td>Ra 0.4</td></tr>
+    </table>
+  </section>
+
+  <section class="n1-cta" id="cta">
+    <div>
+      <h2 data-i18n="n1.h5">Send one drawing. We answer with a number and a date.</h2>
+      <p data-i18n="n1.p6">PDF, STEP or a photo of a paper print with coffee on it. All three work. What we need besides that: quantity, material, and the finish you can live with.</p>
+    </div>
+    <a href="mailto:sales@werkstatt.example" data-i18n="cta.send">Send the drawing</a>
+  </section>
+
+  <footer class="t-foot"><span>© 2026 Werkstatt Precision · Bao'an, Shenzhen</span><span>sales@werkstatt.example</span></footer>
+</div>
+
+<script>
+const I18N = {
+  en:{
+    'nav.caps':'Workshop','nav.process':'Process','nav.certs':'Tolerances',
+    'cta.talk':'Talk to us','cta.send':'Send the drawing',
+    'n1.issue':'Issue 04 / Tooling and small runs',
+    'n1.h1':'Small runs, made by people who still <em>read drawings</em>.',
+    'n1.p':'We are a 40-person shop behind a bigger factory gate. Prototypes, bridge batches and the awkward 200-piece order your main supplier keeps pushing back. If the drawing has a note in the corner, somebody here will actually read it.',
+    'n1.meta1':'Current capacity','n1.meta2':'6 CNC · 2 lathes · 2 EDM',
+    'n1.meta3':'Tightest tolerance 0.01 mm','n1.meta4':'Fastest sample: 5 working days',
+    'n1.h2':'What actually leaves the door',
+    'n1.p2':'Most of it is not pretty. Fixtures, brackets, a heat sink that had to lose 3 grams, housings for adapters that will be sold under a brand name we never see.',
+    'n1.p3':'We quote from the drawing, not from a category page. So the price you get on Monday is the price on the PO, unless the drawing changes.',
+    'n1.l1':'Aluminium parts','n1.l2':'Small runs','n1.l3':'Finishes','n1.l3v':'Anodise, bead blast, laser',
+    'n1.h3':'The boring part is the schedule',
+    'n1.p4':'A sample in five days is easy to promise and hard to keep. We keep it by holding two machines free every week, which costs us money and is the reason people come back.',
+    'n1.p5':'If a job slips, you hear it the afternoon it slips, not on the ship date. That call is usually mine.',
+    'n1.l4':'Sample','n1.l4v':'5 – 7 working days','n1.l5':'Tooling','n1.l5v':'3 – 4 weeks to T1','n1.l6':'Batch','n1.l6v':'10 – 15 days',
+    'n1.q':'“We would rather lose a job than ship a batch we would not put our own name on.”',
+    'n1.qc':'Workshop lead, 14 years on the floor',
+    'n1.h4':'Tolerances we will sign for',
+    'n1.t1':'Feature','n1.t2':'Standard','n1.t3':'Tight',
+    'n1.r1':'Milled pocket','n1.r2':'Turned OD','n1.r3':'Hole position','n1.r4':'Surface',
+    'n1.h5':'Send one drawing. We answer with a number and a date.',
+    'n1.p6':'PDF, STEP or a photo of a paper print with coffee on it. All three work. What we need besides that: quantity, material, and the finish you can live with.'
+  },
+  zh:{
+    'nav.caps':'车间','nav.process':'流程','nav.certs':'公差',
+    'cta.talk':'联系我们','cta.send':'把图纸发过来',
+    'n1.issue':'第 04 期 / 模具与小批量',
+    'n1.h1':'小批量，交给还愿意<em>看图纸</em>的人做。',
+    'n1.p':'四十来人的车间，挂在一家大厂的门后面。打样、补单，还有你主力供应商一直往后推的那种两三百件。图纸角上写了什么，这里是真的有人看。',
+    'n1.meta1':'现有产能','n1.meta2':'6 台 CNC · 2 台车床 · 2 台火花机',
+    'n1.meta3':'最紧公差 0.01 毫米','n1.meta4':'最快 5 个工作日出样',
+    'n1.h2':'真正从这扇门出去的东西',
+    'n1.p2':'大部分都不好看。治具、支架、一个要减重 3 克的散热片、一批会挂别人牌子卖的适配器外壳。',
+    'n1.p3':'我们照图纸报价，不照类目页报价。所以周一给的价就是订单上的价，除非图纸改了。',
+    'n1.l1':'铝件','n1.l2':'批量','n1.l3':'表面处理','n1.l3v':'阳极、喷砂、镭雕',
+    'n1.h3':'最没意思的部分是排期',
+    'n1.p4':'五天出样，承诺容易，做到难。我们的做法是每周空两台机台出来，这要花钱，也是客户回头的原因。',
+    'n1.p5':'真延期，当天下午就告诉你，不会等到出货日。那个电话一般是我打的。',
+    'n1.l4':'打样','n1.l4v':'5–7 个工作日','n1.l5':'开模','n1.l5v':'3–4 周到 T1','n1.l6':'批量','n1.l6v':'10–15 天',
+    'n1.q':'“宁可丢单，也不发一批自己不愿挂名的货。”',
+    'n1.qc':'车间主管，在一线干了 14 年',
+    'n1.h4':'我们敢签字的公差',
+    'n1.t1':'特征','n1.t2':'常规','n1.t3':'加严',
+    'n1.r1':'铣槽','n1.r2':'车外圆','n1.r3':'孔位','n1.r4':'表面',
+    'n1.h5':'发一张图纸，回一个价和一个日期。',
+    'n1.p6':'PDF、STEP，或者一张沾了咖啡的纸质图拍照都行。另外告诉我们：数量、材料、你能接受的表面处理。'
+  }
+};
+function setLang(l){
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  var items = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], k = el.getAttribute('data-i18n');
+    if (!I18N[l] || !I18N[l][k]) continue;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+    el.innerHTML = I18N[l][k];
+  }
+  var bs = document.querySelectorAll('.wk-fab button');
+  for (var j = 0; j < bs.length; j++) bs[j].className = bs[j].getAttribute('data-lang') === l ? 'on' : '';
+}
+var langBtns = document.querySelectorAll('.wk-fab button');
+for (var b = 0; b < langBtns.length; b++) {
+  langBtns[b].onclick = function(){ setLang(this.getAttribute('data-lang')); };
+}
+setLang('en');
+</script>
+</body>
+</html>
