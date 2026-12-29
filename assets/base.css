@@ -1,0 +1,56 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#0b1220; --ink-2:#1e293b; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e5e9f0; --bg:#f6f8fb; --white:#fff;
+  --blue:#2563eb; --blue-2:#1d4ed8; --cyan:#06b6d4;
+  --radius:16px; --radius-sm:10px;
+  --sans:'Inter','Noto Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+}
+html{-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;font-size:15px}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
+img{max-width:100%;display:block}
+::selection{background:#dbeafe}
+
+
+
+.t-nav{display:flex;align-items:center;gap:28px;padding:0 40px;height:66px;font-size:13.5px}
+.t-nav .logo{font-weight:800;letter-spacing:-.02em;font-size:16px;display:flex;align-items:center;gap:8px}
+.t-nav .logo i{width:22px;height:22px;border-radius:6px;display:block}
+.t-nav .links{display:flex;gap:22px}
+.t-nav .links a{opacity:.75}
+.t-nav .links a:hover{opacity:1}
+.t-nav .spacer{margin-left:auto}
+.t-btn{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 18px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.t-sec{padding:72px 40px}
+.t-h2{font-size:30px;letter-spacing:-.03em;font-weight:750;line-height:1.2}
+.t-sub{font-size:14.5px;opacity:.7;max-width:560px}
+.ph{border-radius:12px;position:relative;overflow:hidden;display:grid;place-items:center;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.ph:after{content:attr(data-label);position:relative;z-index:2}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;letter-spacing:.02em}
+.fld input,.fld textarea{height:40px;border-radius:7px;border:1px solid #dbe2ea;padding:0 12px;font-family:inherit;font-size:13.5px;background:#fff;color:#0b1220}
+.fld textarea{height:92px;padding:10px 12px;resize:none}
+.t-foot{padding:26px 40px;font-size:12.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;opacity:.65}
+
+/* 微软风格化缩略图（模板缩略） */
+.mini-bar{height:14px;border-radius:4px;background:#e8eef8;margin-bottom:8px}
+.mini-hero{height:64px;border-radius:8px;margin-bottom:8px}
+.mini-row{display:flex;gap:6px}
+.mini-row div{flex:1;height:26px;border-radius:5px;background:#eef2f8}
+
+
+@media(max-width:640px){
+.frame-body{max-width:420px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 0 1px rgba(0,0,0,.03)}
+.t-nav{padding:0 18px;gap:14px}
+.t-nav .links{display:none}
+}
+
+body{margin:0}
+.wk-fab{position:fixed;right:16px;bottom:16px;display:flex;gap:4px;align-items:center;background:rgba(11,18,32,.93);padding:6px;border-radius:999px;z-index:99;box-shadow:0 14px 34px -14px rgba(0,0,0,.55)}
+.wk-fab a,.wk-fab button{padding:6px 11px;border-radius:999px;color:#cbd5e1;font-weight:600;font-size:12.5px;text-decoration:none;border:0;background:none;cursor:pointer;line-height:1}
+.wk-fab button.on{background:#2563eb;color:#fff}
+.wk-fab a:hover,.wk-fab button:hover{color:#fff}
+@media(max-width:640px){.wk-fab{right:10px;bottom:10px}.wk-fab a,.wk-fab button{padding:6px 9px;font-size:12px}}

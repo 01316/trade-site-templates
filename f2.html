@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bright Works | 工厂类 / 品质透明</title>
+<meta name="description" content="Bright Works 外贸展示模板，工厂类 / 品质透明，中英双语。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="./assets/base.css">
+<style>
+
+.f2{background:#fff;color:#101828}
+.f2 .t-nav{border-bottom:1px solid #eef1f6}
+.f2 .logo i{background:#0f172a}
+.f2 .t-btn{background:#0f172a;color:#fff;border-radius:999px}
+.f2-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:70px 40px 56px;align-items:center;background:linear-gradient(180deg,#fbfcfe,#fff)}
+.f2-hero h1{font-size:42px;line-height:1.14;letter-spacing:-.035em;font-weight:800}
+.f2-hero p{margin-top:16px;font-size:15px;color:#5a6b82;max-width:460px}
+.f2-hero .t-btn{margin-top:26px}
+.f2-hero-img{display:grid;grid-template-rows:1.25fr .75fr;gap:10px}
+.f2-hero-img div{border-radius:14px}
+.f2-strip{display:flex;gap:40px;padding:24px 40px;border-top:1px solid #eef1f6;border-bottom:1px solid #eef1f6;flex-wrap:wrap}
+.f2-strip div strong{font-size:24px;letter-spacing:-.03em;display:block}
+.f2-strip div span{font-size:12.5px;color:#6b7c94}
+.f2-qc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.f2-qc div{border-top:2px solid #0f172a;padding-top:14px}
+.f2-qc h4{font-size:14.5px;margin-bottom:6px}
+.f2-qc p{font-size:12.5px;color:#6b7c94;line-height:1.6}
+.f2-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.f2-gallery .ph{height:150px}
+.f2-logos{display:flex;gap:36px;flex-wrap:wrap;align-items:center;justify-content:center;padding:34px 40px;border-top:1px solid #eef1f6;border-bottom:1px solid #eef1f6;font-weight:700;letter-spacing:.14em;font-size:12.5px;color:#b1bccc}
+.f2-contact{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:44px 40px;background:#0f172a;color:#fff;flex-wrap:wrap}
+.f2-contact h2{font-size:24px;letter-spacing:-.02em}
+.f2-contact p{font-size:13.5px;color:#9aa9bd;margin-top:6px}
+.f2-contact .t-btn{background:#fff;color:#0f172a}
+
+
+@media(max-width:640px){
+.frame-body{max-width:420px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 0 1px rgba(0,0,0,.03)}
+.t-nav{padding:0 18px;gap:14px}
+.t-nav .links{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wk-fab">
+  <a href="./index.html">&larr; 模板库</a>
+  <button data-lang="en" class="on">EN</button>
+  <button data-lang="zh">中</button>
+</div>
+
+<div class="pane f2" data-pane="f2">
+  <nav class="t-nav">
+    <div class="logo"><i></i>Bright Works</div>
+    <div class="links">
+      <a href="#" data-i18n="nav.caps">Capabilities</a>
+      <a href="#" data-i18n="nav.process">Quality</a>
+      <a href="#" data-i18n="nav.certs">Facility</a>
+      <a href="#" data-i18n="nav.about">Clients</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="t-btn" href="#" data-i18n="cta.tour">Book a Factory Tour</a>
+  </nav>
+
+  <header class="f2-hero">
+    <div>
+      <h1 data-i18n="f2.h1">We make small appliances for brands that do not want to own a factory.</h1>
+      <p data-i18n="f2.p">6,000 m² in Longgang, 180 people, and most line supervisors have been here longer than three years. Every shipment goes out with a QC report you can forward as it is.</p>
+      <a class="t-btn" href="#" data-i18n="cta.rfq">Request a Quote</a>
+    </div>
+    <div class="f2-hero-img">
+      <div class="ph" data-label="Factory exterior · 1600×1000" style="background:linear-gradient(135deg,#dbe6f5,#eef4fb)"></div>
+      <div class="ph" data-label="Assembly line · 1600×640" style="background:linear-gradient(135deg,#e3ecf7,#f7fafd)"></div>
+    </div>
+  </header>
+
+  <div class="f2-strip">
+    <div><strong>6,000 m²</strong><span data-i18n="f2.k1">production floor</span></div>
+    <div><strong>180</strong><span data-i18n="f2.k2">on the payroll</span></div>
+    <div><strong>98.6%</strong><span data-i18n="f2.k3">on time in 2025</span></div>
+    <div><strong>0.4%</strong><span data-i18n="f2.k4">defect rate in the field</span></div>
+  </div>
+
+  <section class="t-sec">
+    <h2 class="t-h2" data-i18n="f2.h2">Quality is a process, not a promise</h2>
+    <p class="t-sub" data-i18n="f2.sub">Four checks between the raw material and your warehouse.</p>
+    <div class="f2-qc">
+      <div><h4>IQC</h4><p data-i18n="f2.q1">Every lot gets measured and tested. If the supplier’s COA does not match what we measure, the lot goes back on their truck.</p></div>
+      <div><h4>IPQC</h4><p data-i18n="f2.q2">Someone walks the line every two hours. No shift starts before the first article is signed.</p></div>
+      <div><h4>FQC</h4><p data-i18n="f2.q3">Everything gets a function test. Appearance and packing are sampled at AQL 0.65.</p></div>
+      <div><h4>OQA</h4><p data-i18n="f2.q4">Before it ships: photo report, seal check, drop test on the carton.</p></div>
+    </div>
+  </section>
+
+  <section class="t-sec" style="padding-top:0">
+    <h2 class="t-h2" data-i18n="f2.h3">Inside the facility</h2>
+    <div class="f2-gallery">
+      <div class="ph" data-label="SMT line" style="background:linear-gradient(135deg,#e6edf7,#f6f9fd)"></div>
+      <div class="ph" data-label="Assembly" style="background:linear-gradient(135deg,#e9eff8,#f7fafd)"></div>
+      <div class="ph" data-label="Testing room" style="background:linear-gradient(135deg,#e4ebf6,#f4f8fc)"></div>
+      <div class="ph" data-label="Warehouse" style="background:linear-gradient(135deg,#edf2f9,#fafcfe)"></div>
+      <div class="ph" data-label="Tooling shop" style="background:linear-gradient(135deg,#e7eef7,#f6f9fd)"></div>
+      <div class="ph" data-label="Showroom" style="background:linear-gradient(135deg,#eaf0f8,#f8fbfd)"></div>
+    </div>
+  </section>
+
+  <div class="f2-logos"><span>ACME</span><span>NORTHWIND</span><span>BLUEPEAK</span><span>VERTEX</span><span>KAIROS</span></div>
+
+  <div class="f2-contact">
+    <div>
+      <h2 data-i18n="f2.h4">Got a new SKU for this quarter?</h2>
+      <p data-i18n="f2.p4">Send drawings, or a sample you like. You will get DFM notes and a price, usually inside two days.</p>
+    </div>
+    <a class="t-btn" href="#" data-i18n="cta.rfq">Request a Quote</a>
+  </div>
+
+  <footer class="t-foot"><span>© 2026 Bright Works Industrial Co., Ltd.</span><span>hello@brightworks.cn</span></footer>
+</div>
+
+<script>
+const I18N = {
+  en:{
+    'nav.caps':'Capabilities',
+    'nav.process':'Process',
+    'nav.certs':'Certifications',
+    'nav.about':'About',
+    'nav.all':'All products',
+    'nav.new':'New arrivals',
+    'nav.oem':'OEM service',
+    'nav.tour':'Factory tour',
+    'cta.quote':'Get a Quote',
+    'cta.rfq':'Request a Quote',
+    'cta.cap':'Download Capability Deck',
+    'cta.tour':'Book a Factory Tour',
+    'cta.talk':'Talk to us',
+    'cta.order':'Order sample',
+    'cta.sample':'Request a sample',
+    'cta.send':'Send inquiry',
+    'cta.pick':'Choose collection',
+    'form.name':'Name',
+    'form.company':'Company',
+    'form.email':'Work email',
+    'form.volume':'Est. volume',
+    'form.msg':'Project details',
+    'f2.h1':'We make small appliances for brands that do not want to own a factory.',
+    'f2.p':'6,000 m² in Longgang, 180 people, and most line supervisors have been here longer than three years. Every shipment goes out with a QC report you can forward as it is.',
+    'f2.k1':'production floor',
+    'f2.k2':'on the payroll',
+    'f2.k3':'on time in 2025',
+    'f2.k4':'defect rate in the field',
+    'f2.h2':'Quality is a process, not a promise',
+    'f2.sub':'Four checks between the raw material and your warehouse.',
+    'f2.q1':'Every lot gets measured and tested. If the supplier’s COA does not match what we measure, the lot goes back on their truck.',
+    'f2.q2':'Someone walks the line every two hours. No shift starts before the first article is signed.',
+    'f2.q3':'Everything gets a function test. Appearance and packing are sampled at AQL 0.65.',
+    'f2.q4':'Before it ships: photo report, seal check, drop test on the carton.',
+    'f2.h3':'Inside the facility',
+    'f2.h4':'Got a new SKU for this quarter?',
+    'f2.p4':'Send drawings, or a sample you like. You will get DFM notes and a price, usually inside two days.'
+  },
+  zh:{
+    'nav.caps':'制造能力',
+    'nav.process':'流程',
+    'nav.certs':'认证',
+    'nav.about':'关于我们',
+    'nav.all':'全部产品',
+    'nav.new':'新品',
+    'nav.oem':'OEM 服务',
+    'nav.tour':'预约验厂',
+    'cta.quote':'获取报价',
+    'cta.rfq':'索取工厂报价',
+    'cta.cap':'下载能力手册',
+    'cta.tour':'预约验厂',
+    'cta.talk':'联系我们',
+    'cta.order':'订购样品',
+    'cta.sample':'申请样品',
+    'cta.send':'提交询盘',
+    'cta.pick':'选择系列',
+    'form.name':'姓名',
+    'form.company':'公司',
+    'form.email':'企业邮箱',
+    'form.volume':'预估数量',
+    'form.msg':'项目说明',
+    'f2.h1':'给不想自己开厂的品牌做小家电。',
+    'f2.p':'6000 ㎡ 厂房，主营小家电与消费电子。每批出货附质检报告，可直接交给你的客户。',
+    'f2.k1':'生产面积',
+    'f2.k2':'熟练工人',
+    'f2.k3':'准时交付率（2025）',
+    'f2.k4':'现场不良率',
+    'f2.h2':'品质是四道检查，不是一句承诺',
+    'f2.sub':'从原料到你的仓库，四道检查点。',
+    'f2.q1':'来料检验：每批物料的尺寸、电气性能、供应商 COA 交叉核对。',
+    'f2.q2':'过程巡检：每 2 小时巡线一次，每班开工前做首件确认。',
+    'f2.q3':'成品检验：100% 功能测试，外观与包装按 AQL 0.65 抽检。',
+    'f2.q4':'出货审核：出货前拍照留档，封箱与纸箱跌落测试。',
+    'f2.h3':'厂区实景',
+    'f2.h4':'这个季度要开新品？',
+    'f2.p4':'把图纸或参考样寄来，我们回 DFM 意见和报价。'
+  }
+};
+
+function setLang(l){
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  var items = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], k = el.getAttribute('data-i18n');
+    if (!I18N[l] || !I18N[l][k]) continue;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+    el.innerHTML = I18N[l][k];
+  }
+  var bs = document.querySelectorAll('.wk-fab button');
+  for (var j = 0; j < bs.length; j++) bs[j].className = bs[j].getAttribute('data-lang') === l ? 'on' : '';
+}
+var langBtns = document.querySelectorAll('.wk-fab button');
+for (var b = 0; b < langBtns.length; b++) {
+  langBtns[b].onclick = function(){ setLang(this.getAttribute('data-lang')); };
+}
+setLang('en');
+
+</script>
+</body>
+</html>

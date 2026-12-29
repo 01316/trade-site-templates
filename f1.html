@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forge &amp; Flow | 工厂类 / 产能驱动</title>
+<meta name="description" content="Forge &amp; Flow 外贸展示模板，工厂类 / 产能驱动，中英双语。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="./assets/base.css">
+<style>
+
+.f1{background:#0b1220;color:#e8eef8}
+.f1 .t-nav{background:rgba(11,18,32,.9);border-bottom:1px solid rgba(255,255,255,.08)}
+.f1 .logo i{background:linear-gradient(135deg,#3b82f6,#22d3ee)}
+.f1 .t-btn{background:#2563eb;color:#fff}
+.f1-hero{padding:84px 40px 64px;background:
+  radial-gradient(900px 420px at 82% -10%,rgba(37,99,235,.35),transparent 65%),
+  linear-gradient(180deg,#0b1220,#101a2e)}
+.f1-hero h1{font-size:46px;line-height:1.1;letter-spacing:-.035em;font-weight:800;max-width:780px}
+.f1-hero h1 em{font-style:normal;color:#60a5fa}
+.f1-hero p{margin-top:18px;font-size:15.5px;color:#9fb0c9;max-width:600px}
+.f1-hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.f1 .ghost{border:1px solid rgba(255,255,255,.22);color:#e8eef8}
+.f1-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.09);border-top:1px solid rgba(255,255,255,.09);border-bottom:1px solid rgba(255,255,255,.09)}
+.f1-kpis div{background:#0b1220;padding:26px 24px}
+.f1-kpis strong{display:block;font-size:30px;letter-spacing:-.03em;color:#fff}
+.f1-kpis span{font-size:12.5px;color:#8296b3}
+.f1-certs{display:flex;gap:26px;flex-wrap:wrap;padding:22px 40px;border-bottom:1px solid rgba(255,255,255,.08);font-size:12px;letter-spacing:.12em;color:#7d90ad;font-weight:600}
+.f1-caps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.f1-cap{border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px;background:rgba(255,255,255,.03)}
+.f1-cap b{display:block;font-size:15px;margin-bottom:8px;color:#fff}
+.f1-cap p{font-size:12.8px;color:#93a4bd;line-height:1.6}
+.f1-cap i{display:block;width:26px;height:26px;border-radius:7px;background:rgba(96,165,250,.16);margin-bottom:14px}
+.f1-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:34px}
+.f1-step{border-left:2px solid rgba(96,165,250,.4);padding-left:14px}
+.f1-step b{font-size:12px;letter-spacing:.1em;color:#60a5fa}
+.f1-step h4{font-size:14.5px;margin:6px 0 4px;color:#fff}
+.f1-step p{font-size:12.2px;color:#8fa2bb;line-height:1.5}
+.f1-cta{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border-top:1px solid rgba(255,255,255,.08)}
+.f1-cta-l{padding:56px 40px}
+.f1-cta-l h2{font-size:28px;letter-spacing:-.03em}
+.f1-cta-l p{color:#9fb0c9;font-size:14px;margin-top:10px;max-width:420px}
+.f1-form{padding:44px 40px;background:#0e1829;border-left:1px solid rgba(255,255,255,.08)}
+.f1-form .fld input,.f1-form .fld textarea{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#fff}
+.f1-form .fld input::placeholder,.f1-form .fld textarea::placeholder{color:#7386a2}
+.f1-form .fld{color:#9fb0c9}
+.f1-form .t-btn{width:100%;margin-top:14px;height:44px}
+
+
+@media(max-width:640px){
+.frame-body{max-width:420px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 0 1px rgba(0,0,0,.03)}
+.t-nav{padding:0 18px;gap:14px}
+.t-nav .links{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wk-fab">
+  <a href="./index.html">&larr; 模板库</a>
+  <button data-lang="en" class="on">EN</button>
+  <button data-lang="zh">中</button>
+</div>
+
+<div class="pane f1" data-pane="f1">
+  <nav class="t-nav">
+    <div class="logo"><i></i>FORGE&amp;FLOW</div>
+    <div class="links">
+      <a href="#" data-i18n="nav.caps">Capabilities</a>
+      <a href="#" data-i18n="nav.process">Process</a>
+      <a href="#" data-i18n="nav.certs">Certifications</a>
+      <a href="#" data-i18n="nav.about">About</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="t-btn" href="#" data-i18n="cta.quote">Get a Quote</a>
+  </nav>
+
+  <header class="f1-hero">
+    <h1 data-i18n="f1.h1">We build chargers and power banks under <em>somebody else’s logo</em>.</h1>
+    <p data-i18n="f1.p">Factory in Bao’an, Shenzhen. Two SMT lines in 2010, eight now. Most of what leaves our dock ends up in the US, Germany and Japan with a customer’s name printed on it.</p>
+    <div class="f1-hero-actions">
+      <a class="t-btn" href="#" data-i18n="cta.rfq">Request a Factory Quote</a>
+      <a class="t-btn ghost" href="#" data-i18n="cta.cap">Download Capability Deck</a>
+    </div>
+  </header>
+
+  <div class="f1-kpis">
+    <div><strong>120k</strong><span data-i18n="f1.k1">units a month</span></div>
+    <div><strong>8</strong><span data-i18n="f1.k2">lines running</span></div>
+    <div><strong>2010</strong><span data-i18n="f1.k3">in business since</span></div>
+    <div><strong>32</strong><span data-i18n="f1.k4">countries shipped to</span></div>
+  </div>
+
+  <div class="f1-certs">
+    <span>ISO 9001</span><span>ISO 14001</span><span>CE</span><span>FCC</span><span>RoHS</span><span>UL</span><span>BSCI</span>
+  </div>
+
+  <section class="t-sec">
+    <h2 class="t-h2" data-i18n="f1.h2">What we build</h2>
+    <p class="t-sub" data-i18n="f1.sub">Four cells in one building. Tooling, assembly and test never leave the site, so a bad batch gets caught the same afternoon instead of at the port.</p>
+    <div class="f1-caps">
+      <div class="f1-cap"><i></i><b data-i18n="f1.c1">PCB Assembly</b><p data-i18n="f1.c1d">Four lines, lead-free. We can place 0201. AOI on every panel, X-ray wherever there is a BGA.</p></div>
+      <div class="f1-cap"><i></i><b data-i18n="f1.c2">Injection Molding</b><p data-i18n="f1.c2d">Twelve presses, 50 to 250 tons. The tool shop is next door, which is why a revision takes days and not weeks.</p></div>
+      <div class="f1-cap"><i></i><b data-i18n="f1.c3">Cable Assembly</b><p data-i18n="f1.c3d">USB-C, Lightning, and the odd harness nobody else wants to quote. Pull test and Hi-Pot on every single piece.</p></div>
+      <div class="f1-cap"><i></i><b data-i18n="f1.c4">Testing &amp; QC</b><p data-i18n="f1.c4d">Aging racks, electronic load, a drop rig and two thermal chambers. Test records are kept three years, which your auditor will like.</p></div>
+    </div>
+  </section>
+
+  <section class="t-sec" style="padding-top:0">
+    <h2 class="t-h2" data-i18n="f1.h3">How a job usually runs</h2>
+    <div class="f1-flow">
+      <div class="f1-step"><b>01</b><h4 data-i18n="f1.s1">Inquiry &amp; DFM</h4><p data-i18n="f1.s1d">Send a drawing or a sample. The DFM note comes back in two days and usually lists three things that will cost you money later.</p></div>
+      <div class="f1-step"><b>02</b><h4 data-i18n="f1.s2">Prototype</h4><p data-i18n="f1.s2d">Printed or machined. Seven to ten days, faster if the shop is quiet.</p></div>
+      <div class="f1-step"><b>03</b><h4 data-i18n="f1.s3">Tooling</h4><p data-i18n="f1.s3d">Three to four weeks to T1. Two rounds of changes are in the price.</p></div>
+      <div class="f1-step"><b>04</b><h4 data-i18n="f1.s4">Mass production</h4><p data-i18n="f1.s4d">Pilot run first, then weekly output and a photo report every Friday.</p></div>
+      <div class="f1-step"><b>05</b><h4 data-i18n="f1.s5">Shipping</h4><p data-i18n="f1.s5d">FOB or EXW as standard. DDP if you would rather not babysit a forwarder.</p></div>
+    </div>
+  </section>
+
+  <div class="f1-cta">
+    <div class="f1-cta-l">
+      <h2 data-i18n="f1.h4">Send the drawing. You get a number in two days.</h2>
+      <p data-i18n="f1.p4">Tell us the product, the price you have to hit, and the volume. What comes back is a costed BOM and a lead time we can hold, not a brochure.</p>
+    </div>
+    <form class="f1-form" onsubmit="return false">
+      <div class="form-row">
+        <label class="fld"><span data-i18n="form.name">Name</span><input placeholder="Jane Doe"></label>
+        <label class="fld"><span data-i18n="form.company">Company</span><input placeholder="Acme Ltd."></label>
+      </div>
+      <div class="form-row" style="margin-top:12px">
+        <label class="fld"><span data-i18n="form.email">Work email</span><input placeholder="jane@acme.com"></label>
+        <label class="fld"><span data-i18n="form.volume">Est. volume</span><input placeholder="5,000 pcs"></label>
+      </div>
+      <label class="fld" style="margin-top:12px"><span data-i18n="form.msg">Project details</span><textarea placeholder="Product type, certifications, target price..."></textarea></label>
+      <button class="t-btn" type="submit" data-i18n="cta.send">Send inquiry</button>
+    </form>
+  </div>
+
+  <footer class="t-foot"><span>© 2026 Forge&amp;Flow Manufacturing Co., Ltd. · Bao'an, Shenzhen</span><span>sales@forge-flow.com</span></footer>
+</div>
+
+<script>
+const I18N = {
+  en:{
+    'nav.caps':'Capabilities',
+    'nav.process':'Process',
+    'nav.certs':'Certifications',
+    'nav.about':'About',
+    'nav.all':'All products',
+    'nav.new':'New arrivals',
+    'nav.oem':'OEM service',
+    'nav.tour':'Factory tour',
+    'cta.quote':'Get a Quote',
+    'cta.rfq':'Request a Quote',
+    'cta.cap':'Download Capability Deck',
+    'cta.tour':'Book a Factory Tour',
+    'cta.talk':'Talk to us',
+    'cta.order':'Order sample',
+    'cta.sample':'Request a sample',
+    'cta.send':'Send inquiry',
+    'cta.pick':'Choose collection',
+    'form.name':'Name',
+    'form.company':'Company',
+    'form.email':'Work email',
+    'form.volume':'Est. volume',
+    'form.msg':'Project details',
+    'f1.h1':'Contract manufacturing for power &amp; charging products.',
+    'f1.p':'Factory in Bao’an, Shenzhen. Two SMT lines in 2010, eight now. Most of what leaves our dock ends up in the US, Germany and Japan with a customer’s name printed on it.',
+    'f1.k1':'units a month',
+    'f1.k2':'lines running',
+    'f1.k3':'in business since',
+    'f1.k4':'countries shipped to',
+    'f1.h2':'What we build',
+    'f1.sub':'Four cells in one building. Tooling, assembly and test never leave the site, so a bad batch gets caught the same afternoon instead of at the port.',
+    'f1.c1':'PCB Assembly',
+    'f1.c1d':'Four lines, lead-free. We can place 0201. AOI on every panel, X-ray wherever there is a BGA.',
+    'f1.c2':'Injection Molding',
+    'f1.c2d':'Twelve presses, 50 to 250 tons. The tool shop is next door, which is why a revision takes days and not weeks.',
+    'f1.c3':'Cable Assembly',
+    'f1.c3d':'USB-C, Lightning, and the odd harness nobody else wants to quote. Pull test and Hi-Pot on every single piece.',
+    'f1.c4':'Testing &amp; QC',
+    'f1.c4d':'Aging racks, electronic load, a drop rig and two thermal chambers. Test records are kept three years, which your auditor will like.',
+    'f1.h3':'How a job usually runs',
+    'f1.s1':'Inquiry &amp; DFM',
+    'f1.s1d':'Send a drawing or a sample. The DFM note comes back in two days and usually lists three things that will cost you money later.',
+    'f1.s2':'Prototype',
+    'f1.s2d':'Printed or machined. Seven to ten days, faster if the shop is quiet.',
+    'f1.s3':'Tooling',
+    'f1.s3d':'Three to four weeks to T1. Two rounds of changes are in the price.',
+    'f1.s4':'Mass production',
+    'f1.s4d':'Pilot run first, then weekly output and a photo report every Friday.',
+    'f1.s5':'Shipping',
+    'f1.s5d':'FOB or EXW as standard. DDP if you would rather not babysit a forwarder.',
+    'f1.h4':'Send the drawing. You get a number in two days.',
+    'f1.p4':'Tell us the product, the price you have to hit, and the volume. What comes back is a costed BOM and a lead time we can hold, not a brochure.'
+  },
+  zh:{
+    'nav.caps':'制造能力',
+    'nav.process':'流程',
+    'nav.certs':'认证',
+    'nav.about':'关于我们',
+    'nav.all':'全部产品',
+    'nav.new':'新品',
+    'nav.oem':'OEM 服务',
+    'nav.tour':'预约验厂',
+    'cta.quote':'获取报价',
+    'cta.rfq':'索取工厂报价',
+    'cta.cap':'下载能力手册',
+    'cta.tour':'预约验厂',
+    'cta.talk':'联系我们',
+    'cta.order':'订购样品',
+    'cta.sample':'申请样品',
+    'cta.send':'提交询盘',
+    'cta.pick':'选择系列',
+    'form.name':'姓名',
+    'form.company':'公司',
+    'form.email':'企业邮箱',
+    'form.volume':'预估数量',
+    'form.msg':'项目说明',
+    'f1.h1':'给别人的品牌做充电器和充电宝。',
+    'f1.p':'深圳 OEM/ODM 工厂，15 年专注充电器、充电宝与线束组件，服务 32 个国家的品牌客户。',
+    'f1.k1':'月产能（台）',
+    'f1.k2':'SMT 与组装线',
+    'f1.k3':'制造经验',
+    'f1.k4':'出口市场',
+    'f1.h2':'我们做什么',
+    'f1.sub':'四个生产单元在同一厂区内，模具、组装与测试共享同一套质控闭环。',
+    'f1.c1':'PCBA 贴片',
+    'f1.c1d':'4 条 SMT 线，无铅工艺，支持 0201 元件，AOI + X-Ray 检测。',
+    'f1.c2':'注塑成型',
+    'f1.c2d':'12 台 50T–250T 注塑机，自有模具车间，改模迭代快。',
+    'f1.c3':'线束组装',
+    'f1.c3d':'USB-C、Lightning 及定制线束，100% 拉力与高压测试。',
+    'f1.c4':'测试与品控',
+    'f1.c4d':'老化架、电子负载、跌落与高低温箱，全流程可追溯。',
+    'f1.h3':'从询盘到装柜',
+    'f1.s1':'询盘与 DFM',
+    'f1.s1d':'图纸或样品 48 小时内给出可制造性反馈。',
+    'f1.s2':'打样',
+    'f1.s2d':'3D 打印或 CNC 件，7–10 天出样。',
+    'f1.s3':'开模',
+    'f1.s3d':'3–4 周完成模具并产出 T1 样品。',
+    'f1.s4':'量产',
+    'f1.s4d':'先小批试产，再按计划排产，每周出进度报告。',
+    'f1.s5':'出货',
+    'f1.s5d':'FOB / EXW / DDP，可拼柜或整柜直发。',
+    'f1.h4':'把规格发给我们，2 个工作日内出报价。',
+    'f1.p4':'告知产品、目标价与数量，我们回复带成本的 BOM 和真实交期，不发宣传册。'
+  }
+};
+
+function setLang(l){
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  var items = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], k = el.getAttribute('data-i18n');
+    if (!I18N[l] || !I18N[l][k]) continue;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+    el.innerHTML = I18N[l][k];
+  }
+  var bs = document.querySelectorAll('.wk-fab button');
+  for (var j = 0; j < bs.length; j++) bs[j].className = bs[j].getAttribute('data-lang') === l ? 'on' : '';
+}
+var langBtns = document.querySelectorAll('.wk-fab button');
+for (var b = 0; b < langBtns.length; b++) {
+  langBtns[b].onclick = function(){ setLang(this.getAttribute('data-lang')); };
+}
+setLang('en');
+
+</script>
+</body>
+</html>

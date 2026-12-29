@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalog Grid | 产品类 / 多 SKU 目录</title>
+<meta name="description" content="Catalog Grid 外贸展示模板，产品类 / 多 SKU 目录，中英双语。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="./assets/base.css">
+<style>
+
+.p1{background:#fff;color:#111827}
+.p1-promo{background:#111827;color:#fff;text-align:center;font-size:12.5px;padding:9px 20px;letter-spacing:.02em}
+.p1 .t-nav{border-bottom:1px solid #eef1f6}
+.p1 .logo i{background:#f97316}
+.p1 .t-btn{background:#111827;color:#fff;border-radius:8px}
+.p1-hero{padding:52px 40px 36px;text-align:center;background:#fafbfc}
+.p1-hero h1{font-size:38px;letter-spacing:-.035em;line-height:1.15;font-weight:800}
+.p1-hero p{margin-top:12px;color:#6b7280;font-size:14.5px}
+.p1-pills{display:flex;gap:8px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.p1-pills span{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid #e5e7eb;color:#6b7280;background:#fff}
+.p1-pills span.on{background:#111827;border-color:#111827;color:#fff}
+.p1-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:34px 40px 10px}
+.p1-prod{border:1px solid #eef1f6;border-radius:12px;overflow:hidden;transition:.18s;background:#fff}
+.p1-prod:hover{box-shadow:0 14px 30px -18px rgba(0,0,0,.25);transform:translateY(-2px)}
+.p1-prod .ph{height:168px;border-radius:0;background:#f4f6f8}
+.p1-meta{padding:14px 16px 16px}
+.p1-meta .cat{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9ca3af;font-weight:600}
+.p1-meta h4{font-size:14.5px;margin:5px 0 8px;letter-spacing:-.01em}
+.p1-meta .row{display:flex;justify-content:space-between;font-size:12.5px;color:#6b7280}
+.p1-meta .row b{color:#111827}
+.p1-detail{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:52px 40px;border-top:1px solid #eef1f6;align-items:start}
+.p1-spec{width:100%;border-collapse:collapse;font-size:13px;margin-top:18px}
+.p1-spec td{padding:10px 0;border-bottom:1px solid #f1f3f7}
+.p1-spec td:first-child{color:#6b7280;width:44%}
+.p1-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#eef1f6;border-top:1px solid #eef1f6}
+.p1-trust div{background:#fff;padding:24px 26px;font-size:13px}
+.p1-trust b{display:block;font-size:14px;margin-bottom:4px}
+.p1-trust span{color:#6b7280;font-size:12.5px}
+
+
+@media(max-width:640px){
+.frame-body{max-width:420px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 0 1px rgba(0,0,0,.03)}
+.t-nav{padding:0 18px;gap:14px}
+.t-nav .links{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wk-fab">
+  <a href="./index.html">&larr; 模板库</a>
+  <button data-lang="en" class="on">EN</button>
+  <button data-lang="zh">中</button>
+</div>
+
+<div class="pane p1" data-pane="p1">
+  <div class="p1-promo" data-i18n="p1.promo">Sample is free if you are a real buyer. Courier account number, please.</div>
+  <nav class="t-nav">
+    <div class="logo"><i></i>VOLT SUPPLY</div>
+    <div class="links">
+      <a href="#" data-i18n="nav.all">All products</a>
+      <a href="#" data-i18n="nav.new">New arrivals</a>
+      <a href="#" data-i18n="nav.oem">OEM service</a>
+      <a href="#" data-i18n="nav.about">About</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="t-btn" href="#" data-i18n="cta.quote">Get wholesale price</a>
+  </nav>
+
+  <header class="p1-hero">
+    <h1 data-i18n="p1.h1">Charging accessories you can put your own logo on.</h1>
+    <p data-i18n="p1.p">42 SKUs on the shelf for sampling. Logo from 500 pieces. Custom box from 1,000, barcode included.</p>
+    <div class="p1-pills">
+      <span class="on" data-i18n="p1.f1">All</span>
+      <span data-i18n="p1.f2">GaN chargers</span>
+      <span data-i18n="p1.f3">Power banks</span>
+      <span data-i18n="p1.f4">Cables</span>
+      <span data-i18n="p1.f5">Wireless</span>
+    </div>
+  </header>
+
+  <div class="p1-grid">
+    <div class="p1-prod">
+      <div class="ph" data-label="Product photo" style="background:linear-gradient(135deg,#f3f5f8,#e9edf3)"></div>
+      <div class="p1-meta"><div class="cat">GaN Charger</div><h4>65W 3-Port GaN Charger</h4><div class="row"><span>MOQ 500</span><b>$8.90</b></div></div>
+    </div>
+    <div class="p1-prod">
+      <div class="ph" data-label="Product photo" style="background:linear-gradient(135deg,#f3f5f8,#e9edf3)"></div>
+      <div class="p1-meta"><div class="cat">Power Bank</div><h4>20,000mAh 22.5W PD</h4><div class="row"><span>MOQ 300</span><b>$11.20</b></div></div>
+    </div>
+    <div class="p1-prod">
+      <div class="ph" data-label="Product photo" style="background:linear-gradient(135deg,#f3f5f8,#e9edf3)"></div>
+      <div class="p1-meta"><div class="cat">Cable</div><h4>USB-C to C 100W Braided</h4><div class="row"><span>MOQ 1,000</span><b>$1.35</b></div></div>
+    </div>
+    <div class="p1-prod">
+      <div class="ph" data-label="Product photo" style="background:linear-gradient(135deg,#f3f5f8,#e9edf3)"></div>
+      <div class="p1-meta"><div class="cat">Wireless</div><h4>15W Magnetic Charging Pad</h4><div class="row"><span>MOQ 500</span><b>$4.60</b></div></div>
+    </div>
+    <div class="p1-prod">
+      <div class="ph" data-label="Product photo" style="background:linear-gradient(135deg,#f3f5f8,#e9edf3)"></div>
+      <div class="p1-meta"><div class="cat">GaN Charger</div><h4>140W 4-Port Desktop GaN</h4><div class="row"><span>MOQ 300</span><b>$19.80</b></div></div>
+    </div>
+    <div class="p1-prod">
+      <div class="ph" data-label="Product photo" style="background:linear-gradient(135deg,#f3f5f8,#e9edf3)"></div>
+      <div class="p1-meta"><div class="cat">Power Bank</div><h4>10,000mAh Slim MagSafe</h4><div class="row"><span>MOQ 500</span><b>$7.40</b></div></div>
+    </div>
+  </div>
+
+  <section class="p1-detail">
+    <div class="ph" data-label="Product hero · 1600×1200" style="height:300px;background:linear-gradient(135deg,#eef1f5,#dfe5ee)"></div>
+    <div>
+      <div class="cat" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9ca3af;font-weight:600" data-i18n="p1.dk">This is the one most people take</div>
+      <h2 style="font-size:26px;letter-spacing:-.03em;margin:8px 0 6px" data-i18n="p1.dh">65W 3-Port GaN Charger</h2>
+      <p style="font-size:13.5px;color:#6b7280" data-i18n="p1.dp">One brick for the laptop, the tablet and the phone. Folding pins, 100 to 240V, already certified for the EU and the US.</p>
+      <table class="p1-spec">
+        <tr><td data-i18n="p1.s1">Output</td><td>65W total · 45W + 18W + 12W</td></tr>
+        <tr><td data-i18n="p1.s2">Ports</td><td>2× USB-C (PD 3.0) + 1× USB-A</td></tr>
+        <tr><td data-i18n="p1.s3">Input</td><td>100–240V, 50/60Hz</td></tr>
+        <tr><td data-i18n="p1.s4">Certifications</td><td>CE, FCC, RoHS, UKCA, PSE</td></tr>
+        <tr><td data-i18n="p1.s5">Customization</td><td>Logo, color, box, cable length</td></tr>
+      </table>
+      <a class="t-btn" href="#" style="margin-top:20px" data-i18n="cta.sample">Request a sample</a>
+    </div>
+  </section>
+
+  <div class="p1-trust">
+    <div><b data-i18n="p1.tr1">48h dispatch</b><span data-i18n="p1.tr1d">Samples go out in two working days. Same day if you are nice about it.</span></div>
+    <div><b data-i18n="p1.tr2">18-month warranty</b><span data-i18n="p1.tr2d">0.28% replacement rate on 2025 shipments.</span></div>
+    <div><b data-i18n="p1.tr3">OEM ready</b><span data-i18n="p1.tr3d">Private label, retail box, barcode, manual. Nothing left for you to arrange.</span></div>
+  </div>
+
+  <footer class="t-foot"><span>© 2026 Volt Supply Co., Ltd. · Shenzhen</span><span>wholesale@voltsupply.com</span></footer>
+</div>
+
+<script>
+const I18N = {
+  en:{
+    'nav.caps':'Capabilities',
+    'nav.process':'Process',
+    'nav.certs':'Certifications',
+    'nav.about':'About',
+    'nav.all':'All products',
+    'nav.new':'New arrivals',
+    'nav.oem':'OEM service',
+    'nav.tour':'Factory tour',
+    'cta.quote':'Get a Quote',
+    'cta.rfq':'Request a Quote',
+    'cta.cap':'Download Capability Deck',
+    'cta.tour':'Book a Factory Tour',
+    'cta.talk':'Talk to us',
+    'cta.order':'Order sample',
+    'cta.sample':'Request a sample',
+    'cta.send':'Send inquiry',
+    'cta.pick':'Choose collection',
+    'form.name':'Name',
+    'form.company':'Company',
+    'form.email':'Work email',
+    'form.volume':'Est. volume',
+    'form.msg':'Project details',
+    'p1.promo':'Sample is free if you are a real buyer. Courier account number, please.',
+    'p1.h1':'Charging accessories you can put your own logo on.',
+    'p1.p':'42 SKUs on the shelf for sampling. Logo from 500 pieces. Custom box from 1,000, barcode included.',
+    'p1.f1':'All',
+    'p1.f2':'GaN chargers',
+    'p1.f3':'Power banks',
+    'p1.f4':'Cables',
+    'p1.f5':'Wireless',
+    'p1.dk':'This is the one most people take',
+    'p1.dh':'65W 3-Port GaN Charger',
+    'p1.dp':'One brick for the laptop, the tablet and the phone. Folding pins, 100 to 240V, already certified for the EU and the US.',
+    'p1.s1':'Output',
+    'p1.s2':'Ports',
+    'p1.s3':'Input',
+    'p1.s4':'Certifications',
+    'p1.s5':'Customization',
+    'p1.tr1':'48h dispatch',
+    'p1.tr1d':'Samples go out in two working days. Same day if you are nice about it.',
+    'p1.tr2':'18-month warranty',
+    'p1.tr2d':'0.28% replacement rate on 2025 shipments.',
+    'p1.tr3':'OEM ready',
+    'p1.tr3d':'Private label, retail box, barcode, manual. Nothing left for you to arrange.'
+  },
+  zh:{
+    'nav.caps':'制造能力',
+    'nav.process':'流程',
+    'nav.certs':'认证',
+    'nav.about':'关于我们',
+    'nav.all':'全部产品',
+    'nav.new':'新品',
+    'nav.oem':'OEM 服务',
+    'nav.tour':'预约验厂',
+    'cta.quote':'获取报价',
+    'cta.rfq':'索取工厂报价',
+    'cta.cap':'下载能力手册',
+    'cta.tour':'预约验厂',
+    'cta.talk':'联系我们',
+    'cta.order':'订购样品',
+    'cta.sample':'申请样品',
+    'cta.send':'提交询盘',
+    'cta.pick':'选择系列',
+    'form.name':'姓名',
+    'form.company':'公司',
+    'form.email':'企业邮箱',
+    'form.volume':'预估数量',
+    'form.msg':'项目说明',
+    'p1.promo':'优质买家可申请免费样品 · 深圳 48 小时发货',
+    'p1.h1':'充电配件，可以贴你自己的牌子。',
+    'p1.p':'42 个现货 SKU 可供样。500 台起可定制 logo，1000 台起可定制包装。',
+    'p1.f1':'全部',
+    'p1.f2':'GaN 充电器',
+    'p1.f3':'充电宝',
+    'p1.f4':'线材',
+    'p1.f5':'无线充',
+    'p1.dk':'主推 · GaN 充电器',
+    'p1.dh':'65W 三口 GaN 充电器',
+    'p1.dp':'一个充电器搞定笔记本、平板和手机。折叠插脚，100–240V，已过欧美认证。',
+    'p1.s1':'输出',
+    'p1.s2':'接口',
+    'p1.s3':'输入',
+    'p1.s4':'认证',
+    'p1.s5':'定制项',
+    'p1.tr1':'48 小时发货',
+    'p1.tr1d':'样品两个工作日内从深圳发出。',
+    'p1.tr2':'18 个月质保',
+    'p1.tr2d':'2025 年出货换货率低于 0.3%。',
+    'p1.tr3':'OEM 就绪',
+    'p1.tr3d':'含私标、彩盒、条码与说明书。'
+  }
+};
+
+function setLang(l){
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  var items = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], k = el.getAttribute('data-i18n');
+    if (!I18N[l] || !I18N[l][k]) continue;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+    el.innerHTML = I18N[l][k];
+  }
+  var bs = document.querySelectorAll('.wk-fab button');
+  for (var j = 0; j < bs.length; j++) bs[j].className = bs[j].getAttribute('data-lang') === l ? 'on' : '';
+}
+var langBtns = document.querySelectorAll('.wk-fab button');
+for (var b = 0; b < langBtns.length; b++) {
+  langBtns[b].onclick = function(){ setLang(this.getAttribute('data-lang')); };
+}
+setLang('en');
+
+</script>
+</body>
+</html>

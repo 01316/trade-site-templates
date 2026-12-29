@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dark Gear | 产品类 / 单品页</title>
+<meta name="description" content="Dark Gear 外贸展示模板，产品类 / 单品页，中英双语。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="./assets/base.css">
+<style>
+
+.p2{background:#05070c;color:#eef2f8}
+.p2 .t-nav{border-bottom:1px solid rgba(255,255,255,.07)}
+.p2 .logo i{background:linear-gradient(135deg,#22d3ee,#2563eb)}
+.p2 .t-btn{background:#22d3ee;color:#04080f;border-radius:999px}
+.p2-hero{position:relative;padding:64px 40px 56px;display:grid;grid-template-columns:1fr .9fr;gap:30px;align-items:center;background:radial-gradient(760px 420px at 72% 30%,rgba(34,211,238,.18),transparent 65%)}
+.p2-hero h1{font-size:52px;line-height:1.02;letter-spacing:-.045em;font-weight:800}
+.p2-hero h1 span{display:block;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:#22d3ee;font-weight:700;margin-bottom:16px}
+.p2-hero p{margin-top:18px;color:#9aa8bd;font-size:14.5px;max-width:420px}
+.p2-hero .t-btn{margin-top:26px}
+.p2-stage{height:330px;border-radius:18px;background:
+  radial-gradient(240px 240px at 50% 46%,rgba(34,211,238,.35),transparent 70%),
+  linear-gradient(160deg,#0a1220,#060911);
+  border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;position:relative}
+.p2-stage:after{content:"PRODUCT SHOT";position:absolute;bottom:14px;font-size:10.5px;letter-spacing:.18em;color:rgba(255,255,255,.28)}
+.p2-obj{width:96px;height:150px;border-radius:18px;background:linear-gradient(160deg,#1f2937,#0b1220);border:1px solid rgba(34,211,238,.5);box-shadow:0 0 40px rgba(34,211,238,.25) inset,0 20px 40px -20px rgba(0,0,0,.8);position:relative}
+.p2-obj:before{content:"";position:absolute;top:14px;left:14px;right:14px;height:6px;border-radius:4px;background:rgba(34,211,238,.55)}
+.p2-feat{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+.p2-feat div{background:#05070c;padding:26px 24px}
+.p2-feat b{display:block;font-size:22px;letter-spacing:-.03em;color:#fff}
+.p2-feat span{font-size:12px;color:#8296b3}
+.p2-spec{padding:56px 40px}
+.p2-spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:24px}
+.p2-spec-grid div{display:flex;justify-content:space-between;font-size:13px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.p2-spec-grid div span:first-child{color:#8296b3}
+.p2-spec-grid div span:last-child{color:#eef2f8;font-weight:600}
+.p2-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 40px 56px}
+.p2-gallery .ph{height:170px;background:#0a1220}
+.p2-buy{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:40px;background:linear-gradient(90deg,rgba(34,211,238,.12),transparent);border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
+.p2-buy h2{font-size:26px;letter-spacing:-.03em}
+.p2-buy p{color:#9aa8bd;font-size:13.5px;margin-top:6px}
+
+
+@media(max-width:640px){
+.frame-body{max-width:420px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 0 1px rgba(0,0,0,.03)}
+.t-nav{padding:0 18px;gap:14px}
+.t-nav .links{display:none}
+.p2-hero h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+<div class="wk-fab">
+  <a href="./index.html">&larr; 模板库</a>
+  <button data-lang="en" class="on">EN</button>
+  <button data-lang="zh">中</button>
+</div>
+
+<div class="pane p2" data-pane="p2">
+  <nav class="t-nav">
+    <div class="logo"><i></i>AMPED</div>
+    <div class="links">
+      <a href="#" data-i18n="nav.all">Product</a>
+      <a href="#" data-i18n="nav.caps">Specs</a>
+      <a href="#" data-i18n="nav.new">Gallery</a>
+      <a href="#" data-i18n="nav.oem">OEM</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="t-btn" href="#" data-i18n="cta.order">Order sample</a>
+  </nav>
+
+  <header class="p2-hero">
+    <div>
+      <h1><span data-i18n="p2.k">Amped One</span>20,000mAh.<br>65W. Pocket-sized.</h1>
+      <p data-i18n="p2.p">Charges a 14-inch laptop at full speed and still goes in an inside pocket. The little screen shows real wattage, not a made-up percentage.</p>
+      <a class="t-btn" href="#" data-i18n="cta.order">Order sample · $32</a>
+    </div>
+    <div class="p2-stage"><div class="p2-obj"></div></div>
+  </header>
+
+  <div class="p2-feat">
+    <div><b>65W</b><span data-i18n="p2.f1">USB-C PD output</span></div>
+    <div><b>20,000</b><span data-i18n="p2.f2">mAh · 74Wh</span></div>
+    <div><b>1.5h</b><span data-i18n="p2.f3">Full recharge time</span></div>
+    <div><b>298g</b><span data-i18n="p2.f4">Net weight</span></div>
+  </div>
+
+  <section class="p2-spec">
+    <h2 class="t-h2" data-i18n="p2.h2">Full specifications</h2>
+    <div class="p2-spec-grid">
+      <div><span data-i18n="p2.s1">Cell type</span><span>Li-polymer, 4× 5,000mAh</span></div>
+      <div><span data-i18n="p2.s2">Input</span><span>USB-C 60W max</span></div>
+      <div><span data-i18n="p2.s3">Output</span><span>USB-C 65W + USB-A 22.5W</span></div>
+      <div><span data-i18n="p2.s4">Display</span><span>0.96-inch TFT. Watts, minutes left, temperature.</span></div>
+      <div><span data-i18n="p2.s5">Cycle life</span><span>≥ 800 cycles to 80%</span></div>
+      <div><span data-i18n="p2.s6">Certifications</span><span>CE, FCC, RoHS, UN38.3, MSDS</span></div>
+      <div><span data-i18n="p2.s7">Housing</span><span>PC + ABS, soft-touch finish</span></div>
+      <div><span data-i18n="p2.s8">Customization</span><span>Color, logo, cable, retail box</span></div>
+    </div>
+  </section>
+
+  <div class="p2-gallery">
+    <div class="ph" data-label="Front" style="background:linear-gradient(135deg,#0b1220,#16233a)"></div>
+    <div class="ph" data-label="Side profile" style="background:linear-gradient(135deg,#0a1220,#111a2b)"></div>
+    <div class="ph" data-label="In use" style="background:linear-gradient(135deg,#0b1424,#182641)"></div>
+  </div>
+
+  <div class="p2-buy">
+    <div>
+      <h2 data-i18n="p2.h3">Sample in three days. Container in twenty.</h2>
+      <p data-i18n="p2.p3">MOQ 500. Logo and box from 1,000, and we eat the box tooling at 3,000.</p>
+    </div>
+    <a class="t-btn" href="#" data-i18n="cta.order">Order sample</a>
+  </div>
+
+  <footer class="t-foot"><span>© 2026 Amped Labs · Shenzhen</span><span>b2b@ampedlabs.co</span></footer>
+</div>
+
+<script>
+const I18N = {
+  en:{
+    'nav.caps':'Capabilities',
+    'nav.process':'Process',
+    'nav.certs':'Certifications',
+    'nav.about':'About',
+    'nav.all':'All products',
+    'nav.new':'New arrivals',
+    'nav.oem':'OEM service',
+    'nav.tour':'Factory tour',
+    'cta.quote':'Get a Quote',
+    'cta.rfq':'Request a Quote',
+    'cta.cap':'Download Capability Deck',
+    'cta.tour':'Book a Factory Tour',
+    'cta.talk':'Talk to us',
+    'cta.order':'Order sample',
+    'cta.sample':'Request a sample',
+    'cta.send':'Send inquiry',
+    'cta.pick':'Choose collection',
+    'form.name':'Name',
+    'form.company':'Company',
+    'form.email':'Work email',
+    'form.volume':'Est. volume',
+    'form.msg':'Project details',
+    'p2.k':'Amped One',
+    'p2.p':'A power bank that charges a 14-inch laptop at full speed and still fits in a jacket pocket. Built-in display, airline-safe capacity.',
+    'p2.f1':'USB-C PD output',
+    'p2.f2':'mAh · 74Wh',
+    'p2.f3':'Full recharge time',
+    'p2.f4':'Net weight',
+    'p2.h2':'Full specifications',
+    'p2.s1':'Cell type',
+    'p2.s2':'Input',
+    'p2.s3':'Output',
+    'p2.s4':'Display',
+    'p2.s5':'Cycle life',
+    'p2.s6':'Certifications',
+    'p2.s7':'Housing',
+    'p2.s8':'Customization',
+    'p2.h3':'Sample in three days. Container in twenty.',
+    'p2.p3':'MOQ 500. Logo and box from 1,000, and we eat the box tooling at 3,000.'
+  },
+  zh:{
+    'nav.caps':'制造能力',
+    'nav.process':'流程',
+    'nav.certs':'认证',
+    'nav.about':'关于我们',
+    'nav.all':'全部产品',
+    'nav.new':'新品',
+    'nav.oem':'OEM 服务',
+    'nav.tour':'预约验厂',
+    'cta.quote':'获取报价',
+    'cta.rfq':'索取工厂报价',
+    'cta.cap':'下载能力手册',
+    'cta.tour':'预约验厂',
+    'cta.talk':'联系我们',
+    'cta.order':'订购样品',
+    'cta.sample':'申请样品',
+    'cta.send':'提交询盘',
+    'cta.pick':'选择系列',
+    'form.name':'姓名',
+    'form.company':'公司',
+    'form.email':'企业邮箱',
+    'form.volume':'预估数量',
+    'form.msg':'项目说明',
+    'p2.k':'Amped One',
+    'p2.p':'能给 14 寸笔记本满速供电，又能塞进内袋。小屏显示的是真实瓦数，不是编出来的百分比。',
+    'p2.f1':'USB-C PD 输出',
+    'p2.f2':'mAh · 74Wh',
+    'p2.f3':'充满时间',
+    'p2.f4':'净重',
+    'p2.h2':'完整规格',
+    'p2.s1':'电芯',
+    'p2.s2':'输入',
+    'p2.s3':'输出',
+    'p2.s4':'显示屏',
+    'p2.s5':'循环寿命',
+    'p2.s6':'认证',
+    'p2.s7':'外壳',
+    'p2.s8':'定制项',
+    'p2.h3':'3 天出样，20 天出柜。',
+    'p2.p3':'500 台起订，1000 台起可定制 logo 与包装。'
+  }
+};
+
+function setLang(l){
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  var items = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], k = el.getAttribute('data-i18n');
+    if (!I18N[l] || !I18N[l][k]) continue;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+    el.innerHTML = I18N[l][k];
+  }
+  var bs = document.querySelectorAll('.wk-fab button');
+  for (var j = 0; j < bs.length; j++) bs[j].className = bs[j].getAttribute('data-lang') === l ? 'on' : '';
+}
+var langBtns = document.querySelectorAll('.wk-fab button');
+for (var b = 0; b < langBtns.length; b++) {
+  langBtns[b].onclick = function(){ setLang(this.getAttribute('data-lang')); };
+}
+setLang('en');
+
+</script>
+</body>
+</html>

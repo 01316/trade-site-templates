@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Precision Dark | 工厂类 / 技术能力</title>
+<meta name="description" content="Precision Dark 外贸展示模板，工厂类 / 技术能力，中英双语。">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="./assets/base.css">
+<style>
+
+.f3{background:#080b12;color:#dfe7f2}
+.f3 .t-nav{border-bottom:1px solid rgba(255,255,255,.07)}
+.f3 .logo i{background:#7c3aed}
+.f3 .t-btn{background:#7c3aed;color:#fff}
+.f3-hero{padding:80px 40px 60px;background-image:linear-gradient(rgba(124,58,237,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(124,58,237,.07) 1px,transparent 1px);background-size:44px 44px}
+.f3-hero h1{font-size:44px;letter-spacing:-.035em;line-height:1.1;font-weight:800;max-width:700px}
+.f3-hero h1 span{color:#a78bfa}
+.f3-hero p{margin-top:16px;color:#9aa8bd;font-size:15px;max-width:560px}
+.f3-table{margin-top:36px;border:1px solid rgba(255,255,255,.1);border-radius:12px;overflow:hidden}
+.f3-tr{display:grid;grid-template-columns:1.2fr 1fr 1.6fr;gap:0;font-size:13px;border-bottom:1px solid rgba(255,255,255,.07)}
+.f3-tr:last-child{border-bottom:0}
+.f3-tr div{padding:14px 18px}
+.f3-tr div+div{border-left:1px solid rgba(255,255,255,.07)}
+.f3-tr.head{background:rgba(255,255,255,.04);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#8a99b0;font-weight:700}
+.f3-tr .k{color:#fff;font-weight:600}
+.f3-tr .v{color:#9aa8bd}
+.f3-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.f3-tier{border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:24px;background:rgba(255,255,255,.02)}
+.f3-tier.hot{border-color:#7c3aed;background:rgba(124,58,237,.08)}
+.f3-tier h4{font-size:16px;margin-bottom:6px}
+.f3-tier .qty{font-size:12px;color:#a78bfa;letter-spacing:.06em;font-weight:600}
+.f3-tier ul{list-style:none;margin-top:14px;font-size:12.8px;color:#9aa8bd;display:grid;gap:8px}
+.f3-tier ul li:before{content:"•";margin-right:8px;color:#7c3aed}
+.f3-faq{margin-top:32px;display:grid;gap:10px}
+.f3-faq details{border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:0 18px;background:rgba(255,255,255,.02)}
+.f3-faq summary{list-style:none;cursor:pointer;padding:15px 0;font-size:14px;font-weight:600;color:#fff;display:flex;justify-content:space-between}
+.f3-faq summary::-webkit-details-marker{display:none}
+.f3-faq summary:after{content:"+";color:#7c3aed;font-weight:700}
+.f3-faq details[open] summary:after{content:"−"}
+.f3-faq p{font-size:13px;color:#9aa8bd;padding:0 0 15px;max-width:640px}
+
+
+@media(max-width:640px){
+.frame-body{max-width:420px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 0 1px rgba(0,0,0,.03)}
+.t-nav{padding:0 18px;gap:14px}
+.t-nav .links{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wk-fab">
+  <a href="./index.html">&larr; 模板库</a>
+  <button data-lang="en" class="on">EN</button>
+  <button data-lang="zh">中</button>
+</div>
+
+<div class="pane f3" data-pane="f3">
+  <nav class="t-nav">
+    <div class="logo"><i></i>PRECISION</div>
+    <div class="links">
+      <a href="#" data-i18n="nav.caps">Capabilities</a>
+      <a href="#" data-i18n="nav.process">Engagement</a>
+      <a href="#" data-i18n="nav.certs">Compliance</a>
+      <a href="#" data-i18n="nav.about">FAQ</a>
+    </div>
+    <div class="spacer"></div>
+    <a class="t-btn" href="#" data-i18n="cta.talk">Talk to Engineering</a>
+  </nav>
+
+  <header class="f3-hero">
+    <h1 data-i18n="f3.h1">OEM and ODM, from the first sketch to <span>the loaded container</span>.</h1>
+    <p data-i18n="f3.p">No trading company in the middle. The engineer who quotes you is the one who signs off your T1 sample.</p>
+    <div class="f1-hero-actions" style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">
+      <a class="t-btn" href="#" data-i18n="cta.rfq">Start a Project</a>
+    </div>
+  </header>
+
+  <section class="t-sec" style="padding-top:52px">
+    <h2 class="t-h2" data-i18n="f3.h2">Capability matrix</h2>
+    <p class="t-sub" data-i18n="f3.sub">What we do here, what we send out, and who is still on the hook when it comes back wrong.</p>
+    <div class="f3-table">
+      <div class="f3-tr head"><div data-i18n="f3.col1">Function</div><div data-i18n="f3.col2">In-house</div><div data-i18n="f3.col3">Scope / limits</div></div>
+      <div class="f3-tr"><div class="k">Product engineering</div><div class="v">In-house</div><div class="v">ID, ME, EE. SolidWorks and Altium. DFM review inside 48 hours.</div></div>
+      <div class="f3-tr"><div class="k">Tooling</div><div class="v">In-house</div><div class="v">Up to 250 tons. 18 to 25 days to T1, three revisions included.</div></div>
+      <div class="f3-tr"><div class="k">SMT &amp; assembly</div><div class="v">In-house</div><div class="v">Four lines, 01005 up to 5050. 120k a month.</div></div>
+      <div class="f3-tr"><div class="k">Compliance</div><div class="v">Managed</div><div class="v">CE, FCC, RoHS, UL, PSE. We book the lab and we own the paperwork.</div></div>
+      <div class="f3-tr"><div class="k">Logistics</div><div class="v">Managed</div><div class="v">FOB Shenzhen. DDP to the EU and the US. FBA prep if you sell on Amazon.</div></div>
+    </div>
+
+    <h2 class="t-h2" style="margin-top:52px" data-i18n="f3.h3">Engagement models</h2>
+    <div class="f3-tiers">
+      <div class="f3-tier">
+        <div class="qty">1 – 500 pcs</div>
+        <h4 data-i18n="f3.t1">Prototype</h4>
+        <ul><li>CNC / 3D print</li><li>EVT build &amp; test</li><li>Design feedback report</li><li>7–12 days</li></ul>
+      </div>
+      <div class="f3-tier hot">
+        <div class="qty">500 – 5,000 pcs</div>
+        <h4 data-i18n="f3.t2">Pilot batch</h4>
+        <ul><li>Soft tooling</li><li>DVT / PVT validation</li><li>Cert pre-scan before the paid test</li><li>3–5 weeks</li></ul>
+      </div>
+      <div class="f3-tier">
+        <div class="qty">5,000+ pcs</div>
+        <h4 data-i18n="f3.t3">Mass production</h4>
+        <ul><li>Hard tooling</li><li>MP with weekly reports</li><li>Full compliance docs</li><li>Scheduled releases</li></ul>
+      </div>
+    </div>
+
+    <div class="f3-faq">
+      <details open><summary data-i18n="f3.q1">Do you work with startups without a factory audit?</summary><p data-i18n="f3.a1">Yes. Under 500 pieces we start with a paid prototype. No audit, no minimum company size.</p></details>
+      <details><summary data-i18n="f3.q2">Who owns the tooling and the IP?</summary><p data-i18n="f3.a2">You do. Tooling is invoiced once and it is yours. NDA and IP assignment get signed before we open the file.</p></details>
+      <details><summary data-i18n="f3.q3">Can you ship DDP to Amazon FBA?</summary><p data-i18n="f3.a3">Yes. FNSKU labels, poly bags, carton marks. Send the inbound plan and we follow it.</p></details>
+    </div>
+  </section>
+
+  <footer class="t-foot"><span>© 2026 Precision Works · Nanshan, Shenzhen</span><span>engineering@precision.works</span></footer>
+</div>
+
+<script>
+const I18N = {
+  en:{
+    'nav.caps':'Capabilities',
+    'nav.process':'Process',
+    'nav.certs':'Certifications',
+    'nav.about':'About',
+    'nav.all':'All products',
+    'nav.new':'New arrivals',
+    'nav.oem':'OEM service',
+    'nav.tour':'Factory tour',
+    'cta.quote':'Get a Quote',
+    'cta.rfq':'Request a Quote',
+    'cta.cap':'Download Capability Deck',
+    'cta.tour':'Book a Factory Tour',
+    'cta.talk':'Talk to us',
+    'cta.order':'Order sample',
+    'cta.sample':'Request a sample',
+    'cta.send':'Send inquiry',
+    'cta.pick':'Choose collection',
+    'form.name':'Name',
+    'form.company':'Company',
+    'form.email':'Work email',
+    'form.volume':'Est. volume',
+    'form.msg':'Project details',
+    'f3.h1':'OEM / ODM from idea to container, without the hand-offs.',
+    'f3.p':'No trading company in the middle. The engineer who quotes you is the one who signs off your T1 sample.',
+    'f3.h2':'Capability matrix',
+    'f3.sub':'What we do here, what we send out, and who is still on the hook when it comes back wrong.',
+    'f3.col1':'Function',
+    'f3.col2':'In-house',
+    'f3.col3':'Scope / limits',
+    'f3.h3':'Engagement models',
+    'f3.t1':'Prototype',
+    'f3.t2':'Pilot batch',
+    'f3.t3':'Mass production',
+    'f3.q1':'Do you work with startups without a factory audit?',
+    'f3.a1':'Yes. Under 500 pieces we start with a paid prototype. No audit, no minimum company size.',
+    'f3.q2':'Who owns the tooling and the IP?',
+    'f3.a2':'You do. Tooling is invoiced once and it is yours. NDA and IP assignment get signed before we open the file.',
+    'f3.q3':'Can you ship DDP to Amazon FBA?',
+    'f3.a3':'Yes. FNSKU labels, poly bags, carton marks. Send the inbound plan and we follow it.'
+  },
+  zh:{
+    'nav.caps':'制造能力',
+    'nav.process':'流程',
+    'nav.certs':'认证',
+    'nav.about':'关于我们',
+    'nav.all':'全部产品',
+    'nav.new':'新品',
+    'nav.oem':'OEM 服务',
+    'nav.tour':'预约验厂',
+    'cta.quote':'获取报价',
+    'cta.rfq':'索取工厂报价',
+    'cta.cap':'下载能力手册',
+    'cta.tour':'预约验厂',
+    'cta.talk':'联系我们',
+    'cta.order':'订购样品',
+    'cta.sample':'申请样品',
+    'cta.send':'提交询盘',
+    'cta.pick':'选择系列',
+    'form.name':'姓名',
+    'form.company':'公司',
+    'form.email':'企业邮箱',
+    'form.volume':'预估数量',
+    'form.msg':'项目说明',
+    'f3.h1':'从第一张草图到装柜，OEM 与 ODM 都自己做。',
+    'f3.p':'一个团队从头跟到尾：结构设计、电子、模具、认证与物流。没有中间贸易商。',
+    'f3.h2':'能力矩阵',
+    'f3.sub':'哪些我们能写进合同自己做，哪些外包但由我们控质。',
+    'f3.col1':'环节',
+    'f3.col2':'自有 / 管理',
+    'f3.col3':'范围与限制',
+    'f3.h3':'合作模式',
+    'f3.t1':'打样',
+    'f3.t2':'小批试产',
+    'f3.t3':'量产',
+    'f3.q1':'没有验厂记录的初创公司能合作吗？',
+    'f3.a1':'可以。500 台以下从付费打样开始，不需要验厂，也不设公司规模门槛。',
+    'f3.q2':'模具和知识产权归谁？',
+    'f3.a2':'归你。模具一次性收费后归客户所有；DFM 开始前签 NDA 与 IP 归属协议。',
+    'f3.q3':'能做 DDP 直发亚马逊 FBA 吗？',
+    'f3.a3':'可以，含 FNSKU 贴标、独立包装与按你入库计划做的箱唛。'
+  }
+};
+
+function setLang(l){
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  var items = document.querySelectorAll('[data-i18n]');
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], k = el.getAttribute('data-i18n');
+    if (!I18N[l] || !I18N[l][k]) continue;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+    el.innerHTML = I18N[l][k];
+  }
+  var bs = document.querySelectorAll('.wk-fab button');
+  for (var j = 0; j < bs.length; j++) bs[j].className = bs[j].getAttribute('data-lang') === l ? 'on' : '';
+}
+var langBtns = document.querySelectorAll('.wk-fab button');
+for (var b = 0; b < langBtns.length; b++) {
+  langBtns[b].onclick = function(){ setLang(this.getAttribute('data-lang')); };
+}
+setLang('en');
+
+</script>
+</body>
+</html>
